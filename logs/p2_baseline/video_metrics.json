@@ -1,0 +1,53 @@
+{
+  "checkpoint": "logs/p2_baseline/model_1000.pt",
+  "environment": "PandaPickCube",
+  "device": "cpu",
+  "mode": "record",
+  "seed": 42,
+  "requested_episodes": 1,
+  "actor_normalization": true,
+  "critic_normalization": true,
+  "baseline_reward": false,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "grasp_z_threshold": 0.2,
+  "success_threshold": 0.05,
+  "cube_x": null,
+  "cube_y": null,
+  "obs_noise": 0.0,
+  "inference_time_seconds": 69.03652095794678,
+  "summary": {
+    "episodes": 1,
+    "mean_reward": 1508.5238317847252,
+    "std_reward": 0.0,
+    "grasp_count": 1,
+    "grasp_rate": 1.0,
+    "grasp_rate_percent": 100.0,
+    "success_count": 1,
+    "success_rate": 1.0,
+    "success_rate_percent": 100.0,
+    "mean_final_pos_err": 0.006432514637708664,
+    "mean_max_cube_z": 0.2568947970867157,
+    "mean_lift_height": 0.22689479775726795
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "seed": 42,
+      "reward": 1508.5238317847252,
+      "steps": 150,
+      "grasped": true,
+      "success": true,
+      "initial_cube_z": 0.029999999329447746,
+      "max_cube_z": 0.2568947970867157,
+      "lift_height": 0.22689479775726795,
+      "initial_pos_err": 0.22820131480693817,
+      "final_pos_err": 0.006432514637708664,
+      "min_pos_err": 0.0006719641969539225
+    }
+  ]
+}

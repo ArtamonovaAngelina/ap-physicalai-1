@@ -1,0 +1,38 @@
+{
+  "experiment_name": "p2_qpos_short",
+  "environment": "PandaPickCube",
+  "device": "cpu",
+  "num_envs": 32,
+  "max_iters": 10,
+  "seed": 1,
+  "save_interval": 5,
+  "normalize_obs": true,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 30.0
+  },
+  "learning_rate": 0.001,
+  "num_steps_per_env": 40,
+  "episode_length": 150,
+  "resume": null,
+  "python_version": "3.10.12",
+  "library_versions": {
+    "torch": "2.14.1+cpu",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "mujoco": "3.5.0",
+    "mujoco-mjx": "3.5.0",
+    "playground": "0.1.0",
+    "rsl-rl-lib": "6.0.0",
+    "numpy": "2.2.6",
+    "brax": "0.14.1",
+    "tensordict": "0.15.6"
+  },
+  "start_time": "2026-12-12T09:13:32.806483",
+  "status": "completed",
+  "training_time_seconds": 104.43685626983643,
+  "training_time_minutes": 1.7406142711639405,
+  "end_time": "2026-12-12T09:15:17.747797"
+}

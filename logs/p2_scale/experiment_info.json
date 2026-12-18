@@ -1,0 +1,38 @@
+{
+  "experiment_name": "p2_scale",
+  "environment": "PandaPickCube",
+  "device": "cuda:0",
+  "num_envs": 2048,
+  "max_iters": 1001,
+  "seed": 1,
+  "save_interval": 50,
+  "normalize_obs": true,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.001,
+  "num_steps_per_env": 40,
+  "episode_length": 150,
+  "resume": null,
+  "python_version": "3.13.16",
+  "library_versions": {
+    "torch": "2.11.0+cu130",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "mujoco": "3.5.0",
+    "mujoco-mjx": "3.5.0",
+    "playground": "0.1.0",
+    "rsl-rl-lib": "6.0.0",
+    "numpy": "2.1.3",
+    "brax": "0.14.1",
+    "tensordict": "0.15.6"
+  },
+  "start_time": "2026-12-12T08:45:36.699511",
+  "status": "interrupted",
+  "training_time_seconds": 239.79785561561584,
+  "training_time_minutes": 3.996630926926931,
+  "end_time": "2026-12-12T08:49:38.009215"
+}
